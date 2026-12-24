@@ -1,25 +1,107 @@
 {
   "expo": {
-    "name": "apex",
-    "slug": "apex",
+    "name": "PEAK",
+    "slug": "peak",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agustin.peak"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#090B12",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.agustin.peak",
+      "versionCode": 2
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "backgroundColor": "#090B12",
+    "scheme": "peak",
+    "splash": {
+      "backgroundColor": "#090B12",
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#3D9BFF"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "PEAK usa tu ubicación para medir los kilómetros cuando salís a correr, caminar o andar en bici."
+        }
+      ],
+      [
+        "expo-dynamic-app-icon",
+        {
+          "hierro": {
+            "image": "./assets/rank/hierro.png",
+            "prerendered": true
+          },
+          "bronce": {
+            "image": "./assets/rank/bronce.png",
+            "prerendered": true
+          },
+          "plata": {
+            "image": "./assets/rank/plata.png",
+            "prerendered": true
+          },
+          "oro": {
+            "image": "./assets/rank/oro.png",
+            "prerendered": true
+          },
+          "platino": {
+            "image": "./assets/rank/platino.png",
+            "prerendered": true
+          },
+          "diamante": {
+            "image": "./assets/rank/diamante.png",
+            "prerendered": true
+          },
+          "maestro": {
+            "image": "./assets/rank/maestro.png",
+            "prerendered": true
+          },
+          "leyenda": {
+            "image": "./assets/rank/leyenda.png",
+            "prerendered": true
+          }
+        }
+      ],
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "Racha",
+              "label": "Racha PEAK",
+              "description": "Tu racha de entrenamiento, el avatar te recuerda entrenar.",
+              "minWidth": "250dp",
+              "minHeight": "170dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 3,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000,
+              "previewImage": "./assets/widget-preview.png"
+            }
+          ]
+        }
+      ],
+      "./plugins/withNoMinify"
+    ]
   }
 }
